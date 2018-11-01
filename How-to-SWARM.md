@@ -52,3 +52,5 @@ $$.swarms.describe("Echo",{
 });
 ```
 Basically we just described the **"Echo"** SWARM that has only one phase called **"say"**. The SWARM phase **say** can be called standalone and it returns the **`Echo is saying: ${message}`** to the caller.
+
+The **this.return** call can be made from **async code** if need it. It not the same as the return of a basic Javascript function but more like "return of the swarm from the phase".
