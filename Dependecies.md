@@ -10,7 +10,7 @@ The role of **build-devel.js** file is to run a specific deps configuration when
 ***
 
 To add a new dependency in a PrivateSky installation just modify the config JSON object present in build-devel.js accordingly.<br><br>
-If you need to add a dependency from npm just add something like this in the JSON:
+If you need to add a **dependency from npm** just add something like this in the JSON:
 ```javascript
 {
     "name": "name_of_npm_dependency",
@@ -18,7 +18,7 @@ If you need to add a dependency from npm just add something like this in the JSO
     "actions": ["install"]
 }
 ```
-If you need to add a dependency from github just add something like this in the JSON:
+If you need to add a **dependency from github** just add something like this in the JSON:
 ```javascript
 {
     "name": "name_of_github_dependecy",
