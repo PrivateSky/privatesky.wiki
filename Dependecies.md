@@ -1,7 +1,11 @@
 PrivateSky project has a dedicated script that handles all dependencies management (install, update etc.)<br>
-The script that handles PrivateSky deps is found in **bin/scripts/build-devel.js**. <br>
+The script that handles PrivateSky deps is found in **bin/scripts/build-devel.js**.
+
+
 <img src="assets/tutorials/deps/image1.png" alt="build-devel.js file" width="400"><br>
-The role of **build-devel.js** file is to run a specific deps configuration when somebody needs to install or update a PrivateSky installation dependecies.<br>
+The role of **build-devel.js** file is to run a specific deps configuration when somebody needs to install or update a PrivateSky installation dependecies.
+
+
 
 ***
 
@@ -9,7 +13,9 @@ The role of **build-devel.js** file is to run a specific deps configuration when
 
 ***
 
-To add a new dependency in a PrivateSky installation just modify the config JSON object present in build-devel.js accordingly.<br><br>
+To add a new dependency in a PrivateSky installation just modify the config JSON object present in build-devel.js accordingly.
+
+
 If you need to add a **dependency from npm** just add something like this in the JSON:
 ```javascript
 {
