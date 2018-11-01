@@ -1,0 +1,54 @@
+# Prerequisites
+First we recommend to read and follow the information found on [Setup](https://github.com/PrivateSky/privatesky/wiki/Setup) and [How to web](https://github.com/PrivateSky/privatesky/wiki/How-to-web) wiki pages.
+
+# Short intro
+The SWARM concept represent the heart and soul of PrivateSky project. In few words a SWARM is way to program a flow/choreography that implements a business logic capable to be executed on different PSK Nodes in order to complete a task. 
+
+# Let's dive in
+To describe a SWARM all we need to do is to call $$.swarms.describe function passing a SWARM name and an prototype object.
+```javascript
+$$.swarms.describe("swarmName", {});
+```
+Now the structure of the SWARM prototype object should look something like this
+```javascript
+{
+    public: {},
+    secured: {},
+    local: {},
+    phase1: function(){},
+    phase2: function(){}
+}
+```
+Keywords like **public**, **secured** and **local** are used in order to describe the properties of the SWARM and in the same to specify if and in which conditions the properties should be serialized with the SWARM when passing from a PSK Node to another.
+
+The properties description object can look something like this
+```javascript
+{
+    public:{
+        property_name:"property_type"
+    }
+}
+```
+
+If in a SWARM phase a new property that is not declared is set then the property is marked by default as **local**.
+
+Now that SWARM phase mention was made, a phase is a function that can take arguments and is modeling a task/login specific to the SWARM.
+
+```javascript
+{
+    phaseName: function(arg[, arg2, arg3, ...]){
+        //swarm phase logic
+    }
+}
+```
+A SWARM phase can be part of o list o phases that the SWARM needs to pass in order to complete a specific task or can be used as standalone function that can return directly.
+
+Let's say that we want to write a SWARM that implements a ECHO logic.
+```javascript
+$$.swarms.describe("Echo",{
+    say: function(message){
+        this.return("Echo is saying: "+message);
+    }
+});
+```
+Basically we just described the **Echo** SWARM that has only one phase called **say**. The SWARM phase **say** can be called standalone and it returns the **"Echo is saying: "+message** to the caller.
