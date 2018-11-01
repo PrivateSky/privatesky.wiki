@@ -47,8 +47,8 @@ Let's say that we want to write a SWARM that implements a ECHO logic.
 ```javascript
 $$.swarms.describe("Echo",{
     say: function(message){
-        this.return("Echo is saying: "+message);
+        this.return(`Echo is saying: ${message}`);
     }
 });
 ```
-Basically we just described the **Echo** SWARM that has only one phase called **say**. The SWARM phase **say** can be called standalone and it returns the **"Echo is saying: "+message** to the caller.
+Basically we just described the **"Echo"** SWARM that has only one phase called **"say"**. The SWARM phase **say** can be called standalone and it returns the **`Echo is saying: ${message}`** to the caller.
