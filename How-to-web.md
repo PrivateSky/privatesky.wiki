@@ -96,18 +96,18 @@ After pasting the above code **save** and _exit_ file.
 
 
 # F.A.Q.s
-1. What to do if PSK Node not responding to requests?
+1. What to do if PSK Node is not responding to requests?
 <img src="assets/tutorials/how_to_web/image4.png" alt="PSK Node not responding" width="400">
 
-Make sure that **npm run start** command in running and that there were no build errors that are preventing obtaining the source code of PSK ready.
+Make sure that **npm run start** command is running and that there were no build errors that are preventing obtaining the source code of PSK ready.
 
-**Recommendation**: If the issue persist try to stop all node processes and start again the PSK node by running the **npm run start** command.
+**Recommendation**: If the issue persists try to stop all node processes and start again the PSK node by running the **npm run start** command.
 
 ***
 
 2. What to do if running npm run start or npm run watch command “Unexpected string in JSON at position ” message is displayed?
 
-Open and check the content of **build/build.json** file is JSON complaint and parsable. If it is JSON complaint then check again the code in the last file that you edited before trying to start the PSK Node.
+Open and check the content of **build/build.json** file is JSON compliant and parsable. If it is JSON compliant then check again the code in the last file that you edited before trying to start the PSK Node.
 
 **Recommendation**: To build the PSK source code without getting up the PSK Node process just run **npm run runtime** command. This command will try to build the PSK source code.
 
