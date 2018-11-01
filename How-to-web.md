@@ -103,6 +103,7 @@ Make sure that **npm run start** command in running and that there were no build
 
 **Recommendation**: If the issue persist try to stop all node processes and start again the PSK node by running the **npm run start** command.
 
+***
 
 2. What to do if running npm run start or npm run watch command “Unexpected string in JSON at position ” message is displayed?
 
