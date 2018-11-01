@@ -30,13 +30,13 @@ Suppose that the PSK Node need an Echo swarm capable to show that the system is 
 
 1. Navigate to the directory that holds the PSK Node source code and identify the folder libraries
 
-<img src="assets/tutorials/how_to_web/image2.png" alt="alt text" width="400">
+<img src="assets/tutorials/how_to_web/image2.png" alt="libraries folder" width="400">
 
 2. Open folder libraries and create a new folder called _**example**_
-<img src="assets/tutorials/how_to_web/image3.png" alt="alt text" width="400">
+<img src="assets/tutorials/how_to_web/image3.png" alt="example folder" width="400">
 
 3. In the new folder create a file called _**index.js**_
-<img src="assets/tutorials/how_to_web/image1.png" alt="alt text" width="400">
+<img src="assets/tutorials/how_to_web/image1.png" alt="index file of example folder" width="400">
 
 4. Open the file _**index.js**_ and paste the following code
 ```javascript
@@ -49,16 +49,16 @@ $$.swarms.describe("Echo", {
 After pasting the above code **save** and _exit_ file.
 
 5. Navigate to **privatesky/builds** and edit the file **build.json**
-<img src="assets/tutorials/how_to_web/image8.png" alt="alt text" width="400">
+<img src="assets/tutorials/how_to_web/image8.png" alt="build.json file" width="400">
  
 6. Open the file **build.json** and edit according to next picture
-<img src="assets/tutorials/how_to_web/image6.png" alt="alt text" width="400">
+<img src="assets/tutorials/how_to_web/image6.png" alt="content of build.json file" width="400">
 
 7. Create a folder called **web** in the **PrivateSky** root folder
-<img src="assets/tutorials/how_to_web/image5.png" alt="alt text" width="400">
+<img src="assets/tutorials/how_to_web/image5.png" alt="new web folder" width="400">
 
 8. Into web folder create a file called index.html
-<img src="assets/tutorials/how_to_web/image7.png" alt="alt text" width="400">
+<img src="assets/tutorials/how_to_web/image7.png" alt="new index.html file into web folder" width="400">
 
 9. Open and paste into index.html the following code
 
@@ -88,12 +88,12 @@ After pasting the above code **save** and _exit_ file.
 10. Make sure that the command npm run watch is still running
 
 11. Now run the index.html file in a browser and check console
-<img src="assets/tutorials/how_to_web/image9.png" alt="alt text" width="400">
+<img src="assets/tutorials/how_to_web/image9.png" alt="the result of running a swarm in browser" width="400">
 
 
 # F.A.Q.s
 1. What to do if PSK Node not responding to requests?
-<img src="assets/tutorials/how_to_web/image4.png" alt="alt text" width="400">
+<img src="assets/tutorials/how_to_web/image4.png" alt="PSK Node not responding" width="400">
 
 Make sure that **npm run start** command in running and that there were no build errors that are preventing obtaining the source code of PSK ready.
 
