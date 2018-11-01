@@ -102,9 +102,9 @@ Make sure that **npm run start** command in running and that there were no build
 
 2. What to do if running npm run start or npm run watch command “Unexpected string in JSON at position ” message is displayed?
 
-Open and check the content of build/build.json file is JSON complaint and parsable. If it is JSON complaint then check again the code in the last file that you edited before trying to start the PSK Node.
+Open and check the content of **build/build.json** file is JSON complaint and parsable. If it is JSON complaint then check again the code in the last file that you edited before trying to start the PSK Node.
 
-**Recommendation**: To build the PSK source code without getting up the PSK Node process just run npm run runtime command. This command will try to build the PSK source code.
+**Recommendation**: To build the PSK source code without getting up the PSK Node process just run **npm run runtime** command. This command will try to build the PSK source code.
 
 
 
