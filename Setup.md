@@ -1,3 +1,7 @@
+# Prerequisites
+Install or update **Node** and Npm to version **6.4.0** or newer.
+
+# Install and start a PSK Node
 First of all clone locally PrivateSky Github project:
 ```
 git clone https://github.com/PrivateSky/privatesky
