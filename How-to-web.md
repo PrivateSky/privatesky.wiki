@@ -48,6 +48,9 @@ $$.swarms.describe("Echo", {
 ```
 After pasting the above code **save** and _exit_ file.
 
+**Note**: Basically we describe a swarm called "Echo" that has a phase called say. The phase takes an argument message that is concatenated with the string "Echo is saying: " and returned back to the client.
+
+
 5. Navigate to **privatesky/builds** and edit the file **build.json**
 <img src="assets/tutorials/how_to_web/image8.png" alt="build.json file" width="400">
  
@@ -84,6 +87,7 @@ After pasting the above code **save** and _exit_ file.
 </body>
 </html>
 ```
+**Note**: In few words all we do in client application is to start the swarm called "Echo" with the phase name "say" and the argument "hello world!". And in order to receive our swarm result from the PSK Node we call the onReturn function passing a handler function.
 
 10. Make sure that the command npm run watch is still running
 
