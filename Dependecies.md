@@ -25,3 +25,4 @@ If you need to add a **dependency from github** just add something like this in 
     "src": "https://github.com/name_of_organization_or_github_user/name_of_github_dependecy.git"
 }
 ```
+Once a dependency is added run **npm install** or **npm run update** command according to project status.
