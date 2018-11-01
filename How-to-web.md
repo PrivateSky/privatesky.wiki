@@ -3,7 +3,7 @@ Install or update **Node** and Npm to version **6.4.0** or newer.
 
 # Install and start a PSK Node
 
-First of all clone locally PrivateSky Github project:
+First of all, create a local clone of the PrivateSky Github project:
 ```
 git clone https://github.com/PrivateSky/privatesky
 ```
@@ -12,21 +12,21 @@ Enter into checkout folder and run the following command:
 cd privatesky
 npm install
 ```
-First of all the Node version is checked and if all good installation process begins by downloading required dependencies. Once the installation process is finished with success the following command need to be run:
+The Node version is checked and if all is good, the installation process begins by downloading required dependencies. Once the installation process has finished successfully, the following command needs to be run:
 ```
 npm run start
 ```
-At this point in time our PrivateSky installation is done and our PrivateSky Node is up and ready to go!
+At this point, our PrivateSky installation is done and our PrivateSky Node is up and ready to go!
 
-During development instead of the npm run start command run 
+During development instead of the npm run start command, run 
 ```
 npm run watch
 ```
-**Note:** The difference is that during development PSK Node code is necessary to be rebuilt every time that source code and folders are modified according to the project needs.
+**Note:** The difference is that during development PSK Node code is necessary to be rebuilt every time that source code and folders are modified according to the project's needs.
 
 # How to extend PSK Node functionality
 Extending PSK Node functionality means to add new SWARM definitions that model new business workflows. Adding new SWARM definitions is really easy, all we need to do is to create or update a file with the business logic that is desired.
-Suppose that the PSK Node need an Echo swarm capable to show that the system is up and running and everything goes according to the plan.
+Suppose that the PSK Node needs an Echo swarm capable to show that the system is up and running and everything goes according to plan.
 
 1. Navigate to the directory that holds the PSK Node source code and identify the folder libraries
 
