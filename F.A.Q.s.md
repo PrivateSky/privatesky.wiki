@@ -1,4 +1,4 @@
-1. What to do if PSK Node not responding to requests?
+1. What to do if PSK Node not responding to requests made from browser or any client?
 <img src="assets/tutorials/how_to_web/image4.png" alt="PSK Node not responding" width="400">
 
 Make sure that **npm run start** command in running and that there were no build errors that are preventing obtaining the source code of PSK ready.
