@@ -1,4 +1,4 @@
-PrivateSky project has a dedicated script that handles all dependencies management (install, update etc.)<br>
+PrivateSky project has a dedicated script that handles dependencies management (install, update etc.)<br>
 The script that handles PrivateSky deps is found in **bin/scripts/build-devel.js**.
 
 
@@ -9,7 +9,7 @@ The role of **build-devel.js** file is to run a specific deps configuration when
 
 ***
 
-**Note**: PrivateSky project tries to avoid using NPM packages and NPM in general (or any other build system) for the dependencies for the core of the project and that is why we have a custom script that helps with the deps.
+**Note**: PrivateSky project tries to avoid using NPM packages and NPM in general (or any other build system) for the dependencies of the project's core and that is why we have a custom script that helps with the deps.
 
 ***
 
@@ -24,11 +24,11 @@ If you need to add a **dependency from npm** just add something like this in the
     "actions": ["install"]
 }
 ```
-If you need to add a **dependency from github** just add something like this in the JSON:
+If you need to add a **dependency from github**, just add something like this in the JSON:
 ```javascript
 {
     "name": "name_of_github_dependecy",
     "src": "https://github.com/name_of_organization_or_github_user/name_of_github_dependecy.git"
 }
 ```
-Once a dependency is added run **npm install** or **npm run update** command according to project status.
+Once a dependency is added, run **npm install** or **npm run update** command according to the project's status.
