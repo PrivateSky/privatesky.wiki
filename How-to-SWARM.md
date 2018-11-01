@@ -2,7 +2,7 @@
 First we recommend to read and follow the information found on [Setup](https://github.com/PrivateSky/privatesky/wiki/Setup) and [How to web](https://github.com/PrivateSky/privatesky/wiki/How-to-web) wiki pages.
 
 # Short intro
-The SWARM concept represent the heart and soul of PrivateSky project. In few words a SWARM is way to program a flow/choreography that implements a business logic capable to be executed on different PSK Nodes in order to complete a task. 
+The SWARM concept represents the heart and soul of PrivateSky project. In few words a SWARM is way to program a flow/choreography that implements a business logic capable of being executed on different PSK Nodes in order to complete a task. 
 
 # Let's dive in
 To describe a SWARM all we need to do is to call $$.swarms.describe function passing a SWARM name and an prototype object.
@@ -19,7 +19,7 @@ Now the structure of the SWARM prototype object should look something like this
     phase2: function(){}
 }
 ```
-Keywords like **public**, **secured** and **local** are used in order to describe the properties of the SWARM and in the same to specify if and in which conditions the properties should be serialized with the SWARM when passing from a PSK Node to another.
+Keywords like **public**, **secured** and **local** are used in order to describe the properties of the SWARM and, at the same time, to specify if and in which conditions the properties should be serialized with the SWARM when passing from a PSK Node to another.
 
 The properties description object can look something like this
 ```javascript
@@ -41,9 +41,9 @@ Now that SWARM phase mention was made, a phase is a function that can take argum
     }
 }
 ```
-A SWARM phase can be part of o list o phases that the SWARM needs to pass in order to complete a specific task or can be used as standalone function that can return directly.
+A SWARM phase can be part of a list of phases that the SWARM needs to pass in order to complete a specific task or can be used as standalone function that can return directly.
 
-Let's say that we want to write a SWARM that implements a ECHO logic.
+Let's say that we want to write a SWARM that implements an ECHO logic.
 ```javascript
 $$.swarms.describe("Echo",{
     say: function(message){
@@ -53,4 +53,4 @@ $$.swarms.describe("Echo",{
 ```
 Basically we just described the **"Echo"** SWARM that has only one phase called **"say"**. The SWARM phase **say** can be called standalone and it returns the **`Echo is saying: ${message}`** to the caller.
 
-The **this.return** call can be made from **async code** if need it. It not the same as the return of a basic Javascript function but more like "return of the swarm from the phase".
+The **this.return** call can be made from **async code** if need be. It is not the same as the return of a basic Javascript function, but more like "return of the swarm from the phase".
