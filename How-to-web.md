@@ -48,7 +48,7 @@ $$.swarms.describe("Echo", {
 ```
 After pasting the above code **save** and _exit_ file.
 
-**Note**: Basically we describe a swarm called "Echo" that has a phase called say. The phase takes an argument message that is concatenated with the string "Echo is saying: " and returned back to the client.
+**Note**: Basically we describe a swarm called **"Echo"** that has a phase called **"say"**. The phase takes an argument **"message"** that is concatenated with the string "Echo is saying: " and returned back to the client.
 
 
 5. Navigate to **privatesky/builds** and edit the file **build.json**
