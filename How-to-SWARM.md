@@ -54,3 +54,32 @@ $$.swarms.describe("Echo",{
 Basically we just described the **"Echo"** SWARM that has only one phase called **"say"**. The SWARM phase **say** can be called standalone and it returns the **`Echo is saying: ${message}`** to the caller.
 
 The **this.return** call can be made from **async code** if need be. It is not the same as the return of a basic Javascript function, but more like "return of the swarm from the phase".
+
+# Split SWARM execution code in different contexts
+Let's say that we have an agent that is running in a PrivateSky Node called **"agent/banker"** and and we want to describe a SWARM that requires a phase to be executed by the combines the processing power and business logic in order to complete a SWARM task.
+```javascript
+    $$.swarms.describe("borrow", {
+        public: { collected_amount: "int" },
+        local: { 
+                 available_amount: {
+                                    type: "int",
+                                    value:"100"
+               }
+        },
+        start: function(amount){
+            this.swarm("agent/banker", "receive", amount);
+        },
+        receive:function(amount){
+            let message = "failed";
+            if(this.available_amount >= amount){
+                this.collected_amount = amount;
+                this.available_amount -= amount;
+                message = "success";
+            }
+            this.return(message);
+        };
+   });
+```
+Basically our SWARM will start the execution in the **SYSTEM** environment and then will pass and be executed by our **"agent/banker"**. 
+
+Also as described above in the execution context of **"agent/banker"** a **available_amount** will be defined and instantiated with the value **100**.
