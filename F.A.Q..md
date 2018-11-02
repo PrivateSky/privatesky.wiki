@@ -16,6 +16,6 @@ Open and check the content of **build/build.json** file is JSON complaint and pa
 
 ***
 
-### 3. What to do if after a SWARM is started no result is received even if the SWARM execution "finished"?
+### 3. What to do if after a SWARM is started but no result is received even if the SWARM execution "finished"?
 
 Check where the call of **this.return()** function is made in your SWARM definition and check if is a reachable code.
