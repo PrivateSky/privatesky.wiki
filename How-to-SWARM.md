@@ -55,6 +55,8 @@ Basically we just described the **"Echo"** SWARM that has only one phase called 
 
 The **this.return** call can be made from **async code** if need be. It is not the same as the return of a basic Javascript function, but more like "return of the swarm from the phase".
 
+If no call of the **this.return** is made that the SWARM remains **"in execution"** and no result is return to the caller of the SWARM.
+
 # Split SWARM execution code in different contexts
 Let's say that we have an agent that is running in a PrivateSky Node called **"agent/banker"** and and we want to describe a SWARM that requires a phase to be executed by the agent in his own context.
 ```javascript
