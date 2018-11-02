@@ -85,3 +85,6 @@ Let's say that we have an agent that is running in a PrivateSky Node called **"a
 Basically our SWARM will start the execution in the **SYSTEM** environment and then will pass and be executed by our **"agent/banker"**. 
 
 Also as described above in the execution context of **"agent/banker"** a **available_amount** will be defined and instantiated with the value **100**.
+
+# Describe a SWARM using serial/parallel function calls
+
