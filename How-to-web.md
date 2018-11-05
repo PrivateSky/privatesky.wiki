@@ -94,6 +94,30 @@ After pasting the above code **save** and _exit_ file.
 11. Now run the index.html file in a browser and check console
 <img src="assets/tutorials/how_to_web/image9.png" alt="the result of running a swarm in browser" width="400">
 
+# Angular
+To be able to start a SWARM from an Angular App there are few steps that need to be done.
+
+1. Add the **webruntime.js** and **pskruntime.js** files into the **angular.json** file
+```javascript
+"styles": [
+    "styles.css"
+],
+"scripts": ["path_to_file/webruntime.js", "path_to_file/pskruntime.js"],
+```
+Skipping this step makes Angular App will not be able to load the files.
+
+2. Into the *.ts file that you want to start a SWARM you need to annotate the lines with @ts-ignore for the moment.
+```javascript
+    // @ts-ignore
+    require("callflow");
+    // @ts-ignore
+    const ris = require('interact').createRemoteInteractionSpace('testRemote', 'http://127.0.0.1:8080', 'localhost/agent/system');
+
+    ris.startSwarm('Echo', 'say', "hello world!").onReturn(function(info) {
+        console.log(`Returning message "${info}"` );
+    });
+``` 
+
 
 # F.A.Q.
 For frequent questions and answers please check [F.A.Q page](https://github.com/PrivateSky/privatesky/wiki/F.A.Q.)
