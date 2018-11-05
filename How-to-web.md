@@ -95,7 +95,7 @@ After pasting the above code **save** and _exit_ file.
 <img src="assets/tutorials/how_to_web/image9.png" alt="the result of running a swarm in browser" width="400">
 
 # Angular
-To be able to start a SWARM from an Angular App there are few steps that need to be done.
+In order to start a SWARM from an Angular App, there are few steps that need to be done.
 
 1. Add the **webruntime.js** and **pskruntime.js** files into the **angular.json** file
 ```javascript
@@ -104,7 +104,7 @@ To be able to start a SWARM from an Angular App there are few steps that need to
 ],
 "scripts": ["path_to_file/webruntime.js", "path_to_file/pskruntime.js"],
 ```
-Skipping this step makes Angular App will not be able to load the files.
+By skipping this step the Angular App will not be able to load the files.
 
 2. Into the *.ts file that you want to start a SWARM you need to annotate the lines with @ts-ignore for the moment.
 ```javascript
@@ -120,6 +120,6 @@ Skipping this step makes Angular App will not be able to load the files.
 
 
 # F.A.Q.
-For frequent questions and answers please check [F.A.Q page](https://github.com/PrivateSky/privatesky/wiki/F.A.Q.)
+For frequently asked questions and answers please check [F.A.Q page](https://github.com/PrivateSky/privatesky/wiki/F.A.Q.)
 
 
