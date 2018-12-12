@@ -48,7 +48,7 @@ After pasting the above code **save** and _exit_ file.
 <head>
    <meta charset="UTF-8">
    <title>PSK web</title>
-   <script src="../builds/devel/webruntime.js"></script>
+   <script src="../builds/devel/webshims.js"></script>
    <script src="../builds/devel/pskruntime.js"></script>
 </head>
 <body>
@@ -74,12 +74,12 @@ After pasting the above code **save** and _exit_ file.
 # Angular
 In order to start a SWARM from an Angular App, there are few steps that need to be done.
 
-1. Add the **webruntime.js** and **pskruntime.js** files into the **angular.json** file
+1. Add the **webshims.js** and **pskruntime.js** files into the **angular.json** file
 ```javascript
 "styles": [
     "styles.css"
 ],
-"scripts": ["path_to_file/webruntime.js", "path_to_file/pskruntime.js"],
+"scripts": ["path_to_file/webshims.js", "path_to_file/pskruntime.js"],
 ```
 By skipping this step the Angular App will not be able to load the files.
 
