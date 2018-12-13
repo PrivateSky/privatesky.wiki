@@ -65,9 +65,9 @@ After pasting the above code **save** and _exit_ file.
 ```
 **Note**: In few words all we do in client application is to start the swarm called "Echo" with the phase name "say" and the argument "hello world!". And in order to receive our swarm result from the PSK Node we call the onReturn function passing a handler function.
 
-10. Run the start command
+10. Open an terminal in the project location and run the start command
 ```
-     npm run start
+npm run start
 ```
 
 11. Now run the index.html file in a browser and check console
