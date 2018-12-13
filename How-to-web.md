@@ -69,6 +69,7 @@ After pasting the above code **save** and _exit_ file.
 ```
 npm run start
 ```
+**Note**: For Windows users, make sure that you enable **symlink **support and run the terminal as administrator.
 
 11. Now run the index.html file in a browser and check console
 <img src="assets/tutorials/how_to_web/image9.png" alt="the result of running a swarm in browser" width="400">
