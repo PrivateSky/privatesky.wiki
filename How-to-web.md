@@ -48,18 +48,17 @@ After pasting the above code **save** and _exit_ file.
 <head>
    <meta charset="UTF-8">
    <title>PSK web</title>
-   <script src="../builds/devel/webshims.js"></script>
-   <script src="../builds/devel/pskruntime.js"></script>
+   <script src="../builds/devel/pskclient.js"></script>
 </head>
 <body>
 <script>
-   require("callflow");
-   const ris = require('interact').createRemoteInteractionSpace('testRemote', 'http://127.0.0.1:8080', 'localhost/agent/system');
+   const interact = pskclientRequire("interact");
+    interact.enableRemoteInteractions();
+    const ris = interact.createRemoteInteractionSpace('testRemote', 'http://127.0.0.1:8080', 'localhost/agent/example');
 
-   ris.startSwarm('Echo', 'say', "hello world!").onReturn(function(info) {
-       console.log(`Returning message "${info}"` );
-   });
-
+    ris.startSwarm('Echo', 'say', "hello world!").onReturn(function(info) {
+        console.log(`Returning message "${info}"` );
+    });
 </script>
 </body>
 </html>
@@ -79,16 +78,17 @@ In order to start a SWARM from an Angular App, there are few steps that need to 
 "styles": [
     "styles.css"
 ],
-"scripts": ["path_to_file/webshims.js", "path_to_file/pskruntime.js"],
+"scripts": ["path_to_file/pskclient.js"],
 ```
 By skipping this step the Angular App will not be able to load the files.
 
 2. Into the *.ts file that you want to start a SWARM you need to annotate the lines with @ts-ignore for the moment.
 ```javascript
     // @ts-ignore
-    require("callflow");
+    const interact = pskclientRequire("interact");
+    interact.enableRemoteInteractions();
     // @ts-ignore
-    const ris = require('interact').createRemoteInteractionSpace('testRemote', 'http://127.0.0.1:8080', 'localhost/agent/system');
+    const ris = require('interact').createRemoteInteractionSpace('testRemote', 'http://127.0.0.1:8080', 'localhost/agent/example');
 
     ris.startSwarm('Echo', 'say', "hello world!").onReturn(function(info) {
         console.log(`Returning message "${info}"` );
