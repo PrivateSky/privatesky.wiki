@@ -73,7 +73,7 @@ After pasting the above code **save** and _exit_ file.
 # Angular
 In order to start a SWARM from an Angular App, there are few steps that need to be done.
 
-1. Add the **webshims.js** and **pskruntime.js** files into the **angular.json** file
+1. Add the **pskclient.js** file into the **angular.json** file
 ```javascript
 "styles": [
     "styles.css"
