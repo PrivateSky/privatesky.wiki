@@ -67,7 +67,7 @@ After pasting the above code **save** and _exit_ file.
 
 10. Run the start command
 ```
-npm run start
+     npm run start
 ```
 
 11. Now run the index.html file in a browser and check console
