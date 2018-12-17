@@ -77,7 +77,9 @@ npm run start
 # Angular
 In order to start a SWARM from an Angular App, there are few steps that need to be done.
 
-1. Add the **pskclient.js** file into the **angular.json** file
+1. Put a copy of **pskclient.js** file into angular project workspace.
+
+2. Add the **pskclient.js** file into the **angular.json** file
 ```javascript
 "styles": [
     "styles.css"
@@ -86,7 +88,7 @@ In order to start a SWARM from an Angular App, there are few steps that need to 
 ```
 By skipping this step the Angular App will not be able to load the files.
 
-2. Into the *.ts file that you want to start a SWARM you need to annotate the lines with @ts-ignore for the moment.
+3. Into the *.ts file that you want to start a SWARM you need to annotate the lines with @ts-ignore for the moment.
 ```javascript
     // @ts-ignore
     const interact = pskclientRequire("interact");
