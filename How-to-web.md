@@ -77,7 +77,7 @@ npm run start
 # Angular
 In order to start a SWARM from an Angular App, there are few steps that need to be done.
 
-1. Put a copy of **pskclient.js** file into angular project workspace.
+1. Put a copy of **pskclient.js** file into Angular project workspace from where can be served as static file when running or deploying the Angular project.
 
 2. Add the **pskclient.js** file into the **angular.json** file
 ```javascript
