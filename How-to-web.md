@@ -77,7 +77,7 @@ npm run start
 # Angular
 In order to start a SWARM from an Angular App, there are few steps that need to be done.
 
-1. Put a copy of **pskclient.js** file into Angular project workspace from where can be served as static file when running or deploying the Angular project.
+1. Put a copy of **pskclient.js** file into Angular project workspace (eg. into src/assets folder) from where can be served as static file when running or deploying the Angular project.
 
 2. Add the **pskclient.js** file into the **angular.json** file
 ```javascript
@@ -92,9 +92,10 @@ By skipping this step the Angular App will not be able to load the files.
 ```javascript
     // @ts-ignore
     const interact = pskclientRequire("interact");
+    // @ts-ignore
     interact.enableRemoteInteractions();
     // @ts-ignore
-    const ris = require('interact').createRemoteInteractionSpace('testRemote', 'http://127.0.0.1:8080', 'localhost/agent/example');
+    const ris = interact.createRemoteInteractionSpace('testRemote', 'http://127.0.0.1:8080', 'localhost/agent/example');
 
     ris.startSwarm('Echo', 'say', "hello world!").onReturn(function(info) {
         console.log(`Returning message "${info}"` );
