@@ -88,18 +88,52 @@ Also as described above in the execution context of **"agent/banker"** a **avail
 
 # Describe a SWARM using serial/parallel function calls
 
-Sometimes there is a need to make the phases of a swarm to be executed serial or parallel. If that's the case then use the following API for serial
+Sometimes there is a need to make the phases of a swarm to be executed serial or parallel. If that's the case then use the following API for serial:
 ```javascript
 $$.swarms.describe("swarmName", {
    phase1: function(){
       var serial = this.serial(this.result);
       //this.result function will be called once the execution of serial steps/phases are made
+      
       serial.phase2(serial.progress);
       //the serial.progress function will be called once the phase2 is executed in case there 
       //is a need verify the status of the business logic or gain control of execution in order
       // to change the workflow in case of need
+      
       serial.phase3(serial.progress);
-
+      //once the calls are registered into serial the execution mechanism starts and makes the 
+      //real calls in order to ensure the execution order described above.
+      //...
+   },
+   phase2: function(){
+      //...
+   },
+   phase3: function(){
+      //...
+   },
+   progress: function(err, result){
+      //...
+      //used to ensure that everything goes according to plan and no error occurs
+   },
+   result: function(err, result){
+      //...
+      //here we have the result and a this.return() can be made.
+   }
+});
+```
+For parallel execution the API is similar:
+```javascript
+$$.swarms.describe("swarmName", {
+   phase1: function(){
+      var parallel = this.parallel(this.result);
+      //this.result function will be called once the execution of serial steps/phases are made
+      
+      parallel.phase2(parallel.progress);
+      //the serial.progress function will be called once the phase2 is executed in case there 
+      //is a need verify the status of the business logic or gain control of execution in order
+      // to change the workflow in case of need
+      
+      parallel.phase3(parallel.progress);
       //once the calls are registered into serial the execution mechanism starts and makes the 
       //real calls in order to ensure the execution order described above.
       //...
