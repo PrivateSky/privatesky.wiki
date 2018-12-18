@@ -95,10 +95,13 @@ $$.swarms.describe("swarmName", {
       var serial = this.serial(this.result);
       //this.result function will be called once the execution of serial steps/phases are made
       serial.phase2(serial.progress);
-      //the serial.progress function will be called once the phase2 is executed in case there is a need verify the status of the business logic or gain control of execution in order to change the workflow in case of need
+      //the serial.progress function will be called once the phase2 is executed in case there 
+      //is a need verify the status of the business logic or gain control of execution in order
+      // to change the workflow in case of need
       serial.phase3(serial.progress);
 
-      //once the calls are registered into serial the execution mechanism starts and makes the real calls in order to ensure the execution order described above.
+      //once the calls are registered into serial the execution mechanism starts and makes the 
+      //real calls in order to ensure the execution order described above.
       //...
    },
    phase2: function(){
