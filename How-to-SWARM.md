@@ -126,16 +126,16 @@ For parallel execution the API is similar:
 $$.swarms.describe("swarmName", {
    phase1: function(){
       var parallel = this.parallel(this.result);
-      //this.result function will be called once the execution of serial steps/phases are made
+      //this.result function will be called once the execution of parallel steps/phases are made
       
       parallel.phase2(parallel.progress);
-      //the serial.progress function will be called once the phase2 is executed in case there 
+      //the parallel.progress function will be called once the phase2 is executed in case there 
       //is a need verify the status of the business logic or gain control of execution in order
       // to change the workflow in case of need
       
       parallel.phase3(parallel.progress);
-      //once the calls are registered into serial the execution mechanism starts and makes the 
-      //real calls in order to ensure the execution order described above.
+      //once the calls are registered into parallel the execution mechanism starts and makes the 
+      //real calls in order to ensure the execution all phases and only then calling this.result function.
       //...
    },
    phase2: function(){
