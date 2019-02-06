@@ -22,3 +22,8 @@ During development, instead of the npm run start command run
 npm run watch
 ```
 **Note:** The difference is that during development PSK Node code is necessary to be rebuilt every time that source code and folders are modified according to the project's needs.
+
+To update an existing PrivateSky installation run command:
+```
+npm run update
+```
