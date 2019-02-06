@@ -120,6 +120,9 @@ $$.swarms.describe("swarmName", {
       //function with the err object
    },
    result: function(err, result){
+      //if err is not null it means that an error was thrown by an execution phase or
+      //by the progress function to prevent the rest of execution to take place.
+
       //...
       //here we have the result and a this.return() can be made.
    }
@@ -157,6 +160,9 @@ $$.swarms.describe("swarmName", {
       //function with the err object
    },
    result: function(err, result){
+      //if err is not null it means that an error was thrown by an execution phase or
+      //by the progress function to prevent the rest of execution to take place.
+
       //...
       //here we have the result and a this.return() can be made.
    }
