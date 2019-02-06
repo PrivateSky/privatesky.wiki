@@ -9,7 +9,7 @@ git clone https://github.com/PrivateSky/privatesky
 Enter into checkout folder and run the following command:
 ```
 cd privatesky
-npm install
+npm run install
 ```
 The Node version is checked and if is all good the installation process begins by downloading the required dependencies. Once the installation process has finished successfully, the following command needs to be run:
 ```
