@@ -98,7 +98,7 @@ $$.swarms.describe("swarmName", {
       serial.phase2(this.progress);
       //the serial.progress function will be called once the phase2 is executed in case there 
       //is a need verify the status of the business logic or gain control of execution in order
-      // to change the workflow in case of need
+      // to change the workflow in case of need. 
       
       serial.phase3(this.progress);
       //once the calls are registered into serial the execution mechanism starts and makes the 
@@ -114,6 +114,10 @@ $$.swarms.describe("swarmName", {
    progress: function(err, result){
       //...
       //used to ensure that everything goes according to plan and no error occurs
+
+      //if there is need to stop the rest of execution sequence just throw an error.
+      //The execution mechanism will capture the error and will call the this.result
+      //function with the err object
    },
    result: function(err, result){
       //...
@@ -147,6 +151,10 @@ $$.swarms.describe("swarmName", {
    progress: function(err, result){
       //...
       //used to ensure that everything goes according to plan and no error occurs
+
+      //if there is need to stop the rest of execution sequence just throw an error.
+      //The execution mechanism will capture the error and will call the this.result
+      //function with the err object
    },
    result: function(err, result){
       //...
