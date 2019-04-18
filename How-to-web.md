@@ -54,7 +54,7 @@ After pasting the above code **save** and _exit_ file.
 <script>
    const interact = pskclientRequire("interact");
     interact.enableRemoteInteractions();
-    const ris = interact.createRemoteInteractionSpace('testRemote', 'http://127.0.0.1:8080', 'localhost/agent/example');
+    const ris = interact.createRemoteInteractionSpace('testRemote', 'http://127.0.0.1:8080', 'local/agent/example');
 
     ris.startSwarm('Echo', 'say', "hello world!").onReturn(function(info) {
         console.log(`Returning message "${info}"` );
@@ -63,6 +63,8 @@ After pasting the above code **save** and _exit_ file.
 </body>
 </html>
 ```
+**Note**: Make sure that the connection data ('http://127.0.0.1:8080' and 'local/agent/example') are the correct ones that are displayed in the terminal.
+<img src="assets/tutorials/how_to_web/image8_1.png" alt="connection data" width="400">
 **Note**: In few words all we do in client application is to start the swarm called "Echo" with the phase name "say" and the argument "hello world!". And in order to receive our swarm result from the PSK Node we call the onReturn function passing a handler function.
 
 10. Open an terminal in the project location and run the start command
