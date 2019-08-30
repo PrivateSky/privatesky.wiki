@@ -1,4 +1,4 @@
-= How to build PrivateSky? =
+= How to build PrivateSky =
 
 Building is done automatically when running PrivateSky, however, not always the default configuration is desired. Furthermore, for releasing PrivateSky a production build needs to be created instead of the default debug build.
 
