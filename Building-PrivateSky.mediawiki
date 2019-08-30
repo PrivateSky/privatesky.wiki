@@ -1,0 +1,31 @@
+= How to build PrivateSky? =
+
+Building is done automatically when running PrivateSky, however, not always the default configuration is desired. Furthermore, for releasing PrivateSky a production build needs to be created instead of the default debug build.
+
+== Passing arguments to npm scripts ==
+
+In order to pass arguments to the build script via the <code>npm run</code> command you need to separate them with <code>--</code>, like this:
+
+<source lang="javascript">npm run build -- --prod=true</source>
+== Available flags for build ==
+
+In order to customize the building process, the following flags can be passed:
+
+==== Production builds ====
+Remove the source maps from builds and optimizes for production
+
+<source lang="javascript">--prod=[true|false]</source>
+
+==== Faster builds with fewer targets ====
+Build fewer targets, only those for Node.js 
+
+<source lang="javascript">--quick=[true|false]</source>
+
+==== Custom targets ====
+Use this to specify a different file for configuring targets and their dependencies instead of the default build.json.
+
+<source lang="javascript">--projectMap="path_to_project_map"</source>
+
+==== External targets ====
+Used to specify a folder where the targets should be copied to once they are built.
+<source lang="javascript">--externalTarget="path_to_a_folder"</source>
