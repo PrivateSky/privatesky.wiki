@@ -26,6 +26,14 @@ Use this to specify a different file for configuring targets and their dependenc
 
 <source lang="javascript">--projectMap="path_to_project_map"</source>
 
+==== Output folder ====
+Used to specify a folder where bundles are written to after they are build.
+<source lang="javascript">--output="path_to_a_folder"</source>
+
 ==== External targets ====
-Used to specify a folder where the targets should be copied to once they are built.
+Used to specify a second output folder.
 <source lang="javascript">--externalTarget="path_to_a_folder"</source>
+
+==== Input ====
+Used to specify an entry folder containing files that browserify will scan for dependencies.
+<source lang="javascript">--input="path_to_a_folder"</source>
