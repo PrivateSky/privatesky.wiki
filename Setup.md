@@ -1,5 +1,17 @@
 # Prerequisites
-Install or update **Node** and Npm to version **10.15.3** or newer.
+1. Install or update **Node** and Npm to version **10.15.3** or newer.
+
+2. Install **Python 2.7** if it is not currently installed. (https://www.python.org/downloads/release/python-2716/)
+
+3. Install a C/C++ toolchain, like GCC, with support for C++14 minimum. (Instructions bellow for Windows, most linux distros have one installed by default)
+
+#### On Windows
+Run **as administrator** the following command
+```
+npm install --global --production windows-build-tools
+```
+
+4. Install node-gyp by following the instruction here: https://github.com/nodejs/node-gyp
 
 # Install and start a PSK Node
 First of all, create a local clone of the PrivateSky Github project:
@@ -9,7 +21,7 @@ git clone https://github.com/PrivateSky/privatesky
 Enter into checkout folder and run the following command:
 ```
 cd privatesky
-npm run install
+npm install
 ```
 The Node version is checked and if is all good the installation process begins by downloading the required dependencies. Once the installation process has finished successfully, the following command needs to be run:
 ```
