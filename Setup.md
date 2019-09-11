@@ -3,12 +3,20 @@
 
 2. Install **Python 2.7** if it is not currently installed. (https://www.python.org/downloads/release/python-2716/)
 
-3. Install a C/C++ toolchain, like GCC, with support for C++14 minimum. (Instructions bellow for Windows, most linux distros have one installed by default)
+3. Install a C/C++ toolchain, like GCC, with support for C++14 minimum. (Instructions bellow)
 
 #### On Windows
 Run **as administrator** the following command
 ```
 npm install --global --production windows-build-tools
+```
+
+#### On CentOS
+```
+sudo yum install centos-release-scl-rh
+sudo yum --enablerepo=centos-sclo-rh-testing install devtoolset-7-gcc*
+echo "source scl_source enable devtoolset-7" >> ~/.bashrc
+source ~/.bashrc
 ```
 
 4. Install node-gyp by following the instruction here: https://github.com/nodejs/node-gyp
