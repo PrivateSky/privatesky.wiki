@@ -19,6 +19,11 @@ echo "source scl_source enable devtoolset-7" >> ~/.bashrc
 source ~/.bashrc
 ```
 
+#### On MacOS
+
+Install Xcode.
+You also need to install the Command Line Tools via Xcode. You can find this under the menu Xcode -> Preferences -> Locations (or by running xcode-select --install in your Terminal) 
+
 4. Install node-gyp by following the instruction here: https://github.com/nodejs/node-gyp
 
 # Install and start a PSK Node
