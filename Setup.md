@@ -1,5 +1,5 @@
 # Prerequisites
-1. Install or update **Node** and Npm to version **10.15.3** or newer.
+1. Install or update **Node** and Npm to version **12.14.0** or newer.
 
 2. Install **Python 2.7** if it is not currently installed. (https://www.python.org/downloads/release/python-2716/)
 
